@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Mirage Elixir</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+<header>
+    <nav class="navbar">
+      <div class="logo">Mirage Elixir</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you. Get in touch today!</p>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="cta-banner">
+    <h2>Need Help Quickly?</h2>
+    <p>We respond within 24hrs. For urgent requests, kindly reach us on 
+      <a href="https://wa.me/447366299457" target="_blank">WhatsApp</a>.
+    </p>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-form">
+    <form id="contactForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+    <!-- Success Message -->
+    <p id="successMessage" class="success-message">Thank you! Your message has been sent.</p>
+  </section>
+
+  <!-- Operating Hours -->
+  <section class="hours">
+    <h2>Operating Hours</h2>
+    <ul>
+      <li>Monday – Friday: 09:00 AM – 10:00 PM</li>
+      <li>Saturday: 10:00 AM – 10:00 PM</li>
+      <li>Sunday: Closed</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mirage Elixir. All rights reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+  // Hamburger toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Form Success Message
+    const form = document.getElementById("contactForm");
+    const successMessage = document.getElementById("successMessage");
+
+    form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    successMessage.style.display = "block";
+    form.reset();
+    });
+  </script>
+</body>
+</html>
